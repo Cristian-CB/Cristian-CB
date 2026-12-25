@@ -1,5 +1,5 @@
 
-<h1 align="center">Cristian Sanz</h1>
+<h1 align="center">Cristian</h1>
 
 <p align="center">
   <samp>Web Developer · Software Development Student</samp>
@@ -25,15 +25,7 @@ I enjoy building applications, exploring new technologies and solving problems t
 
 `Java` `JavaScript` `Python` `PHP` `HTML` `CSS` `Git`
 
-### Selected work
 
-**Game Zone**
-A video game catalog built with JavaScript and FastAPI.
-
-**Biblioteca Digital**
-A digital library application developed with Python and FastAPI.
-
----
 
 <p align="center">
   <sub>Always learning. Always building.</sub>
