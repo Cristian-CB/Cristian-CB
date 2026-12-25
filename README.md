@@ -24,15 +24,7 @@ I'm passionate about programming, web development and building useful applicatio
 
 ---
 
-### 🚀 Featured Projects
 
-**Game Zone**
-Video game catalog built with JavaScript and FastAPI.
-
-**Biblioteca Digital**
-A digital library project developed with Python and FastAPI.
-
----
 
 ### 📫 Connect with me
 
