@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://github.com/Cristian-CB">GitHub</a>
   ·
-  <a href="https://www.linkedin.com/in/cristian-sanz-186ba443b/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/cristiansanzdev/">LinkedIn</a>
   ·
   <a href="mailto:cristiansanzar@gmail.com">Email</a>
 </p>
