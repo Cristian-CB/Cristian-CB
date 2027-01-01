@@ -23,7 +23,7 @@ I enjoy building applications, exploring new technologies and solving problems t
 
 ### Technologies
 
-`Java` `JavaScript` `Python` `PHP` `HTML` `CSS` `Git`
+ `JavaScript` `Python` `PHP` `Angular` `Fastapi` `SQL`
 
 
 
